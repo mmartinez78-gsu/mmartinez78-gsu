@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+### this profile is unfinished. look away.
+
+![ea799df83a67fedb00f72d79bebb0d8c](https://github.com/user-attachments/assets/787ebe65-6fc6-471c-9491-dec0de78233c)
+
+Profile Pic to be added soon sorry I'm just not comfortable with my face being up there yet you'll have to give me some time. I have very good reasons for it trust me.
+
 <!--
 **mmartinez78-gsu/mmartinez78-gsu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
